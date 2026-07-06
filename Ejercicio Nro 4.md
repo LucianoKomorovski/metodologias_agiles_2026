@@ -1,0 +1,2 @@
+. ¿Que complejidad agrega el factor humano en el desarrollo de software?
+El factor humano agrega una gran complejidad al desarrollo de software porque introduce variables impredecibles que no pueden controlarse mediante algoritmos o metodologías estrictas, como la brecha linguistica: Traducir los requisitos del cliente (lenguaje de negocio) a código (lenguaje técnico) genera malentendidos frecuentes.

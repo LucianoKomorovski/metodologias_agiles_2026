@@ -1,0 +1,4 @@
+. Ventajas y Desventajas que tienen los diagramas UML
+Relación con la ingeniería tradicional:
+Los diagramas UML funcionan exactamente como los planos de un arquitecto.Permiten visualizar la estructura completa antes de escribir código.Evitan errores costosos antes de empezar la construcción digital.Ventajas: Estandarización universal: Todo desarrollador entiende el mismo idioma visual.Comunicación clara: Facilitan el diálogo entre clientes y programadores.Documentación precisa: Sirven como manual de referencia del sistema.Detección temprana: Ayudan a encontrar fallas de diseño rápido.
+Desventajas: Complejidad excesiva: Pueden ser innecesarios para proyectos muy chicos.Mantenimiento costoso: Exigen mucho tiempo para mantenerlos siempre actualizados.Curva de aprendizaje: Requieren estudiar reglas estrictas de modelado.Desconexión del código: No siempre se actualizan de forma automática.

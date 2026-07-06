@@ -1,0 +1,7 @@
+Un ejemplo claro es el desarrollo de un sistema de transacciones para un banco digital, aplicando las normas mencionadas de la siguiente manera:
+Ejemplo: Desarrollo de una plataforma bancaria internacional
+Mejora la calidad del software (IEEE 730 / ISO 25010): Al aplicar la norma IEEE 730 para el aseguramiento de la calidad y evaluar la seguridad bajo ISO 25010, se detectan vulnerabilidades críticas antes del lanzamiento. Esto reduce los errores en las transferencias y evita filtraciones de datos.
+Optimiza el proceso de desarrollo (CMMI): La empresa utiliza prácticas de nivel 3 de CMMI. Los procesos de estimación, diseño y testing están estandarizados, lo que evita retrasos en las entregas y aumenta la productividad del equipo de desarrollo.
+Mejora la satisfacción del cliente (ISO 9001 / ITIL): Al certificar los procesos bajo ISO 9001 y gestionar el soporte post-lanzamiento con ITIL, el banco garantiza que la aplicación cumple estrictamente con lo prometido y que los incidentes reportados por los usuarios se resuelven en minutos.
+Reduce costos (CMMI / IEEE): Detectar fallas en la fase de diseño mediante estándares de documentación IEEE cuesta hasta 10 veces menos que corregirlas cuando el sistema ya está en producción, minimizando drásticamente los gastos de mantenimiento técnico.
+Aumenta la competitividad (ISO 27001): Contar con la certificación ISO 27001 (Seguridad de la Información) permite a este banco digital diferenciarse de competidores informales, ganando la confianza de corporaciones que buscan un entorno regulado y seguro para su dinero.
